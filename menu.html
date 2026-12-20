@@ -105,6 +105,7 @@ nav { position: fixed; top: 0; left: 0; right: 0; z-index: 500; height: 64px; di
 /* COURSE TITLE + PRICE */
 .course-title-row { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
 .course-title-row .sec-heading { margin-bottom: 12px; }
+.course-meta { font-size: 0.75rem; letter-spacing: 0.08em; color: var(--muted); margin: -4px 0 8px; }
 .course-price-inline { font-family: 'Noto Serif JP', serif; font-size: 1.3rem; font-weight: 300; color: var(--gold); letter-spacing: 0.05em; white-space: nowrap; }
 
 /* ALACARTE */
@@ -211,14 +212,14 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
   <h1 class="page-hero-title">料理とワインについて</h1>
   <p class="page-hero-desc">
     中華料理とワインを通じて、食卓に豊かな時間をお届けします。<br>
-    おまかせコース・アラカルト・ワイン、お好みのスタイルでお楽しみください。
+    コース・アラカルト・ワイン、お好みのスタイルでお楽しみください。
   </p>
   </div>
 </div>
 
 <!-- TAB NAV -->
 <div class="tab-nav">
-  <button class="tab-btn active" id="tab-course">おまかせコース</button>
+  <button class="tab-btn active" id="tab-course">コース</button>
   <button class="tab-btn" id="tab-alacarte">アラカルト</button>
   <button class="tab-btn" id="tab-wine">ワイン</button>
 </div>
@@ -226,11 +227,72 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
 <!-- COURSE SECTION -->
 <div id="section-course">
   <section class="sec">
-    <span class="sec-label">COURSE</span>
+    <span class="sec-label">SHORT COURSE</span>
     <div class="course-title-row">
-      <h2 class="sec-heading">おまかせコース</h2>
+      <h2 class="sec-heading">ショートコース</h2>
+      <span class="course-price-inline">¥4,400</span>
+    </div>
+    <p class="course-meta">ランチ・ディナー　｜　当日予約可</p>
+    <ol class="course-flow">
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">01</span>
+        <div><p class="course-flow-name">前菜3種盛り</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">02</span>
+        <div><p class="course-flow-name">本日の点心</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">03</span>
+        <div><p class="course-flow-name">海老のマンゴーマヨネーズ</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">04</span>
+        <div><p class="course-flow-name">クリーミー担々麺</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">05</span>
+        <div><p class="course-flow-name">本日のデザート</p></div>
+      </li>
+    </ol>
+  </section>
+  <section class="sec">
+    <span class="sec-label">KOBACHI COURSE</span>
+    <div class="course-title-row">
+      <h2 class="sec-heading">季節のこだわり小鉢コース（乾杯ドリンク付）</h2>
+      <span class="course-price-inline">¥5,500</span>
+    </div>
+    <p class="course-meta">ランチ・ディナー　｜　ご来店の前日までにご予約（当日予約不可）</p>
+    <ol class="course-flow">
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">01</span>
+        <div><p class="course-flow-name">選べる乾杯ドリンク（お一人様1杯）</p><p class="course-flow-desc">瓶ビール／ハイボール／紹興酒（グラス）／スパークリングワイン／赤ワイン（2種）／白ワイン（2種）／ソフトドリンク</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">02</span>
+        <div><p class="course-flow-name">季節のこだわり小鉢9種盛り</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">03</span>
+        <div><p class="course-flow-name">ラムとトマトのパイ包み　南乳仕立て</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">04</span>
+        <div><p class="course-flow-name">クリーミー担々麺</p></div>
+      </li>
+      <li class="course-flow-item reveal">
+        <span class="course-flow-num">05</span>
+        <div><p class="course-flow-name">本日のデザート</p></div>
+      </li>
+    </ol>
+  </section>
+  <section class="sec">
+    <span class="sec-label">OMAKASE COURSE</span>
+    <div class="course-title-row">
+      <h2 class="sec-heading">季節のおまかせコース</h2>
       <span class="course-price-inline">¥7,700</span>
     </div>
+    <p class="course-meta">ディナーのみ　｜　ご来店の前日までにご予約（当日予約不可）</p>
     <p class="sec-sub">
       旬の食材と丁寧な仕込みによる中華料理を、コースでお楽しみいただきます。<br>
       香りと味わいの変化を感じながら、料理とワインのペアリングをご堪能ください。
@@ -238,64 +300,49 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
     <ol class="course-flow">
       <li class="course-flow-item reveal">
         <span class="course-flow-num">01</span>
-        <div><p class="course-flow-name">胡桃の飴炊き</p><p class="course-flow-name-cn">琥珀核桃</p><p class="course-flow-desc">渋皮を丁寧に取り除いた胡桃を、麦芽糖でじっくりと飴炊きにしました。表面をキャラメリゼすることで香ばしさとカリッとした食感が加わり、内側のほろ苦さと上品な甘みとのコントラストが楽しめる先付けです。</p></div>
+        <div><p class="course-flow-name">胡桃の飴炊き</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">02</span>
-        <div><p class="course-flow-name">前菜6種盛り合わせ</p><p class="course-flow-name-cn">六味彩碟</p><p class="course-flow-desc">海鮮冷製ビーフン、栗の桂花蜜煮、黒ミル貝の四種香味仕立て、鶏白レバーの赤ワインと紹興酒漬け、よだれ鶏、長芋の粒マスタード和え。</p></div>
+        <div><p class="course-flow-name">季節のこだわり小鉢9種盛り</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">03</span>
-        <div><p class="course-flow-name">自家製大根餅と半熟卵のXO醤のせ</p><p class="course-flow-name-cn">自製蘿蔔糕配溏心蛋及XO醬</p><p class="course-flow-desc">自家製大根餅に半熟卵を添え、XO醬の旨みを重ねました。</p></div>
+        <div><p class="course-flow-name">ラムとトマトのパイ包み　南乳仕立て</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">04</span>
-        <div><p class="course-flow-name">柿の酸辣仕立て</p><p class="course-flow-name-cn">酸辣柿子</p><p class="course-flow-desc">柿の表面をカリッと揚げ、酸辣味のひき肉とニンニクの香りを合わせました。</p></div>
+        <div><p class="course-flow-name">フカヒレのブラウンスープ</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">05</span>
-        <div><p class="course-flow-name">フカヒレスープ</p><p class="course-flow-name-cn">魚翅湯</p><p class="course-flow-desc">鶏や金華ハムなどからじっくりと引いた上湯（シャンタン）で、フカヒレをコトコトと煮含めました。旨みの層を重ねた、奥行きのあるスープです。</p></div>
+        <div><p class="course-flow-name">神戸ポークのミートローフ　豆豉ソースと黒トリュフ香るマッシュポテト添え</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">06</span>
-        <div><p class="course-flow-name">海老のマンゴーマヨネーズ</p><p class="course-flow-name-cn">芒果沙律蝦球</p><p class="course-flow-desc">殻を外し丁寧に下処理をした海老を香ばしく揚げ、完熟マンゴーを合わせたコクのあるマヨネーズソースで和えました。プリッとした食感と甘酸っぱい香りが調和します。</p></div>
+        <div><p class="course-flow-name">クリーミー担々麺 または 海鮮天津飯</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">07</span>
-        <div><p class="course-flow-name">麻婆豆腐 または 鶏白湯そば</p><p class="course-flow-name-cn">麻婆豆腐　或　雞白湯麵</p><p class="course-flow-desc">花椒の痺れと豆板醤の辛みを効かせた本格四川風の麻婆豆腐、または鶏白湯のまろやかな旨みを生かした鶏白湯そばから、お好みでお選びいただけます。</p></div>
-      </li>
-      <li class="course-flow-item reveal">
-        <span class="course-flow-num">08</span>
-        <div><p class="course-flow-name">本日のデザート</p><p class="course-flow-name-cn">今日甜品</p></div>
+        <div><p class="course-flow-name">本日のデザート</p></div>
       </li>
     </ol>
   </section>
   <section class="sec">
-    <span class="sec-label">SHORT COURSE</span>
+    <span class="sec-label">AFTER 21:00</span>
     <div class="course-title-row">
-      <h2 class="sec-heading">ショートコース</h2>
-      <span class="course-price-inline">¥4,400</span>
+      <h2 class="sec-heading">【21時以降】香醇の夜小鉢セット</h2>
+      <span class="course-price-inline">¥2,500</span>
     </div>
+    <p class="course-meta">こだわり小鉢6種・選べる1杯</p>
     <ol class="course-flow">
       <li class="course-flow-item reveal">
         <span class="course-flow-num">01</span>
-        <div><p class="course-flow-name">前菜3種盛り</p><p class="course-flow-name-cn">三味彩</p></div>
+        <div><p class="course-flow-name">選べる乾杯ドリンク（お一人様1杯）</p><p class="course-flow-desc">瓶ビール／ハイボール／紹興酒（グラス）／スパークリングワイン／赤ワイン（2種）／白ワイン（2種）／ソフトドリンク</p></div>
       </li>
       <li class="course-flow-item reveal">
         <span class="course-flow-num">02</span>
-        <div><p class="course-flow-name">本日の点心</p><p class="course-flow-name-cn">點心</p></div>
-      </li>
-      <li class="course-flow-item reveal">
-        <span class="course-flow-num">03</span>
-        <div><p class="course-flow-name">海老のマンゴーマヨネーズ（2尾）</p><p class="course-flow-name-cn">沙律明蝦球</p></div>
-      </li>
-      <li class="course-flow-item reveal">
-        <span class="course-flow-num">04</span>
-        <div><p class="course-flow-name">麻婆豆腐と白ご飯</p><p class="course-flow-name-cn">麻婆豆腐・白飯</p></div>
-      </li>
-      <li class="course-flow-item reveal">
-        <span class="course-flow-num">05</span>
-        <div><p class="course-flow-name">本日のデザート</p><p class="course-flow-name-cn">甜品</p></div>
+        <div><p class="course-flow-name">季節のこだわり小鉢6種盛り</p></div>
       </li>
     </ol>
   </section>
@@ -314,21 +361,21 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
         <div class="alacarte-section reveal">
           <div class="alacarte-header"><span class="alacarte-en">Appetizer</span><h3 class="alacarte-category">前菜</h3></div>
           <div class="alacarte-items">
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">前菜の盛り合わせ　四種（2名様分）</span><span class="alacarte-price">¥2,200</span></div><p class="alacarte-item-desc">香醇の前菜を四種類、少しずつ盛り合わせました。お二人で分けながら、さまざまな味わいをお楽しみください。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">胡桃の飴炊き</span><span class="alacarte-price">¥600</span></div><p class="alacarte-item-desc">渋皮を丁寧に取り除いた胡桃を、麦芽糖でじっくりと飴炊きに。香ばしさと上品な甘みをお楽しみください。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">長芋の粒マスタード和え</span><span class="alacarte-price">¥750</span></div><p class="alacarte-item-desc">歯ざわりのよい長芋に、粒マスタードの風味を合わせた一皿です。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">黒ミル貝の4種香味仕立て</span><span class="alacarte-price">¥1,000</span></div><p class="alacarte-item-desc">黒ミル貝の食感と旨みを、四種の香味とともにお楽しみください。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">麻辣クラゲ</span><span class="alacarte-price">¥1,000</span></div><p class="alacarte-item-desc">クラゲの歯ごたえに、花椒の痺れと唐辛子の辛みを合わせた前菜です。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">よだれ鶏</span><span class="alacarte-price">¥1,100</span></div><p class="alacarte-item-desc">蒸し鶏に四川風のピリ辛だれをたっぷりと。花椒の痺れと香味野菜の香りが食欲をそそります。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">鶏白レバー　紹興酒と赤ワイン</span><span class="alacarte-price">¥1,100</span></div><p class="alacarte-item-desc">丁寧に血抜きをした鶏白レバーを、紹興酒と赤ワインで低温調理。濃厚ながら上品な口当たりです。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">海鮮冷製ビーフン</span><span class="alacarte-price">¥1,500</span></div><p class="alacarte-item-desc">冷製ビーフンに海老と上湯ジュレを合わせ、カラスミパウダーをかけて仕上げました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">前菜の盛り合わせ　4種（2名様分）</span><span class="alacarte-price">¥2,200</span></div><p class="alacarte-item-desc">香醇の前菜を四種類、少しずつ盛り合わせました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">前菜の盛り合わせ　6種（2名様分）</span><span class="alacarte-price">¥3,300</span></div><p class="alacarte-item-desc">香醇の前菜を六種類。お二人でさまざまな味わいをお楽しみください。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">胡桃の飴炊き</span><span class="alacarte-price">¥600</span></div><p class="alacarte-item-desc">胡桃を麦芽糖でじっくりと飴炊きに。香ばしさと上品な甘みが広がります。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">麻辣クラゲ</span><span class="alacarte-price">¥1,000</span></div><p class="alacarte-item-desc">クラゲの歯ごたえに、花椒の痺れと唐辛子の辛みを合わせました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">よだれ鶏</span><span class="alacarte-price">¥1,100</span></div><p class="alacarte-item-desc">蒸し鶏に四川風のピリ辛だれを。花椒と香味野菜が香る一皿です。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">鶏白レバー　紹興酒と赤ワイン</span><span class="alacarte-price">¥1,100</span></div><p class="alacarte-item-desc">鶏白レバーを紹興酒と赤ワインで仕立てました。濃厚でなめらかな口当たりです。</p></div>
           </div>
         </div>
         <div class="alacarte-section reveal">
           <div class="alacarte-header"><span class="alacarte-en">Dim Sum</span><h3 class="alacarte-category">点心</h3></div>
           <div class="alacarte-items">
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">ポルチーニ茸と白腐乳の春巻き　2本・数量限定</span><span class="alacarte-price">¥950</span></div><p class="alacarte-item-desc">ポルチーニ茸の香りを生かし、金華ハムで程よい塩味に。白腐乳のコクとともに。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">自家製大根餅と半熟卵のXO醬のせ　2枚</span><span class="alacarte-price">¥1,300</span></div><p class="alacarte-item-desc">自家製大根餅に半熟卵を添え、XO醬の旨みを重ねました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">ポルチーニ茸と白腐乳の春巻き　2本</span><span class="alacarte-price">¥950</span></div><p class="alacarte-item-desc">ポルチーニ茸の香りと、白腐乳のコクを包んだ春巻きです。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">自家製大根餅と半熟卵のXO醤のせ　2枚</span><span class="alacarte-price">¥1,300</span></div><p class="alacarte-item-desc">自家製大根餅に半熟卵を添え、XO醤の旨みを重ねました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">海老と椎茸のワンタン　2個</span><span class="alacarte-price">¥700</span></div><p class="alacarte-item-desc">海老の甘みと椎茸の旨みを包んだワンタンです。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">ハムスイコー（五目揚げ餅）　2個</span><span class="alacarte-price">¥800</span></div><p class="alacarte-item-desc">五目餡を包んだ揚げ餅。表面の香ばしさと、もちっとした食感をどうぞ。</p></div>
           </div>
         </div>
       </div>
@@ -336,27 +383,25 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
         <div class="alacarte-section reveal">
           <div class="alacarte-header"><span class="alacarte-en">Hot Dishes</span><h3 class="alacarte-category">温菜</h3></div>
           <div class="alacarte-items">
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">柿の酸辣仕立て</span><span class="alacarte-price">¥1,100</span></div><p class="alacarte-item-desc">柿の表面をカリッと揚げ、酸辣味のひき肉とニンニクの香りを合わせました。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">麻婆豆腐</span><span class="alacarte-price">¥1,300</span></div><p class="alacarte-item-desc">花椒の痺れと豆板醤の辛みを効かせた、本格四川風の麻婆豆腐です。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">大海老のチリソース　五尾</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">香ばしく揚げた大海老にチリソースを絡め、パルミジャーノを削りかけました。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">海老のマンゴーマヨネーズ　四尾</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">海老にマンゴーの果実味を生かしたマヨネーズソースを合わせました。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">黒酢の酢豚</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">鎮江香醋を使ったソースで仕上げた酢豚。まろやかな酸味とコクのある甘み。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">麻婆豆腐</span><span class="alacarte-price">¥1,300</span></div><p class="alacarte-item-desc">花椒の痺れと豆板醤の辛みを効かせた、四川風の麻婆豆腐です。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">大海老のチリソース　5尾</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">大海老に、辛みとコクのあるチリソースを絡めました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">海老のマンゴーマヨネーズ　4尾</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">海老にマンゴーの果実味を生かしたマヨネーズソースを合わせました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">黒酢の角煮酢豚</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">豚の角煮を、まろやかな酸味とコクのある黒酢ソースで仕上げました。</p></div>
           </div>
         </div>
         <div class="alacarte-section reveal">
           <div class="alacarte-header"><span class="alacarte-en">Rice &amp; Noodles</span><h3 class="alacarte-category">お食事</h3></div>
           <div class="alacarte-items">
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">本日の炒飯</span><span class="alacarte-price">¥1,400</span></div><p class="alacarte-item-desc">その日の食材を使い、強火で一気に炒め上げた香ばしい炒飯です。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">鶏白湯そば</span><span class="alacarte-price">¥1,400</span></div><p class="alacarte-item-desc">鶏白湯のまろやかな旨みを生かし、細麺と合わせた締めの一杯です。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">本日の炒飯</span><span class="alacarte-price">¥1,400</span></div><p class="alacarte-item-desc">その日の食材を使い、強火で香ばしく炒めた一皿です。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">クリーミー担々麺</span><span class="alacarte-price">¥1,500</span></div><p class="alacarte-item-desc">クリーミーなスープに、香ばしさとほどよい辛みを合わせた担々麺です。</p></div>
             <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">フカヒレスープのリゾット</span><span class="alacarte-price">¥1,600</span></div><p class="alacarte-item-desc">濃厚な白湯スープの旨みをご飯に含ませ、フカヒレを合わせました。</p></div>
+            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">ズワイガニとウニの海鮮天津飯</span><span class="alacarte-price">¥1,800</span></div><p class="alacarte-item-desc">鶏と豚のガラスープで仕立てた餡に、ズワイガニと濃厚なウニを添えました。</p></div>
           </div>
         </div>
         <div class="alacarte-section reveal">
           <div class="alacarte-header"><span class="alacarte-en">Dessert</span><h3 class="alacarte-category">デザート</h3></div>
           <div class="alacarte-items">
             <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">本日のアイス</span><span class="alacarte-price">¥500</span></div><p class="alacarte-item-desc">本日の内容はスタッフにお尋ねください。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">黒胡麻団子　三個</span><span class="alacarte-price">¥700</span></div><p class="alacarte-item-desc">香ばしい黒胡麻餡を包み、もっちりと仕上げました。</p></div>
-            <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">エッグタルト　1個</span><span class="alacarte-price">¥400</span></div><p class="alacarte-item-desc">パイ生地のエッグタルトです。</p></div>
           </div>
         </div>
       </div>
@@ -383,19 +428,20 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
       <p class="wine-cat-lead">J.S.A.ワインエキスパート資格を持つ店主が、その日のワインを選んでご用意します。</p>
       <div class="alacarte-items">
         <div class="alacarte-item">
-          <div class="alacarte-item-top"><span class="alacarte-name">本日のグラス白ワイン</span><span class="alacarte-price">¥1,000</span></div>
+          <div class="alacarte-item-top"><span class="alacarte-name">本日のグラス白ワイン（2種類）</span><span class="alacarte-price">¥1,000</span></div>
           <p class="alacarte-item-desc">ボディは日替わり</p>
         </div>
         <div class="alacarte-item">
-          <div class="alacarte-item-top"><span class="alacarte-name">本日のグラス赤ワイン</span><span class="alacarte-price">¥1,000</span></div>
+          <div class="alacarte-item-top"><span class="alacarte-name">本日のグラス赤ワイン（2種類）</span><span class="alacarte-price">¥1,000</span></div>
           <p class="alacarte-item-desc">ボディは日替わり</p>
         </div>
         <div class="alacarte-item">
-          <div class="alacarte-item-top"><span class="alacarte-name">本日のスパークリングワイン</span><span class="alacarte-price">¥1,000</span></div>
+          <div class="alacarte-item-top"><span class="alacarte-name">本日のスパークリングワイン（1種類）</span><span class="alacarte-price">¥1,000</span></div>
           <p class="alacarte-item-desc">ボディは日替わり</p>
         </div>
       </div>
     </div>
+
     <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">スパークリング</h3><span class="alacarte-en">Sparkling Wine</span></div>
       <div class="alacarte-items">
@@ -405,6 +451,7 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
         </div>
       </div>
     </div>
+
     <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">白ワイン</h3><span class="alacarte-en">White Wine</span></div>
       <div class="alacarte-items">
@@ -415,6 +462,14 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
         <div class="alacarte-item">
           <div class="alacarte-item-top"><span class="alacarte-name">リングス プティ リースリング 2024</span><span class="alacarte-price">¥7,000</span></div>
           <p class="alacarte-item-desc"><span class="wine-body">ライトボディ</span>ドイツ産のワインです。石灰質土壌由来のミネラル感と伸びやかな酸が印象的な、辛口の一本です。</p>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">信州たかやまワイナリー ソーヴィニヨン・ブラン 2022</span><span class="alacarte-price">¥8,000</span></div>
+          <p class="alacarte-item-desc"><span class="wine-body">ライトボディ</span>日本・長野県産。冷涼な産地ならではの爽やかな酸と、ふくよかな果実味が楽しめます。</p>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">信州たかやまワイナリー シャルドネ 2022</span><span class="alacarte-price">¥8,500</span></div>
+          <p class="alacarte-item-desc"><span class="wine-body">フルボディ</span>日本・長野県産。朝晩の涼しさが酸を保ち、日中の陽ざしがブドウを熟させます。リンゴやレモンの凝縮した果実味を、きりっとした酸が引き締めます。</p>
         </div>
         <div class="alacarte-item">
           <div class="alacarte-item-top"><span class="alacarte-name">アルザス GC ゲビュルツトラミネール ヴァロンブール 2024</span><span class="alacarte-price">¥9,000</span></div>
@@ -438,6 +493,7 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
         </div>
       </div>
     </div>
+
     <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">赤ワイン</h3><span class="alacarte-en">Red Wine</span></div>
       <div class="alacarte-items">
@@ -454,15 +510,20 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
           <p class="alacarte-item-desc"><span class="wine-body">フルボディ</span>オーストラリア・サウスオーストラリア産。濃縮したダークベリーの果実味。力強さの中に、抑制のきいたエレガンスを備えたシラーズです。</p>
         </div>
         <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">河内ワイン 金徳葡萄酒 メルロー</span><span class="alacarte-price">¥9,000</span></div>
+          <p class="alacarte-item-desc"><span class="wine-body">ミディアムボディ</span>日本・大阪府産。メルローを樽で一年間熟成。ブルーベリーやスミレの香りに、オークの香りが重なります。みずみずしい果実味と、心地よいタンニンが楽しめます。</p>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">ヴァルポリチェッラ リパッソ スーペリオーレ グロッタ・デル・ニンフェオ</span><span class="alacarte-price">¥10,000</span></div>
+          <p class="alacarte-item-desc"><span class="wine-body">フルボディ</span>イタリア産。フレッシュな赤い果実からスパイスやバニラへと移ろう、複雑な香り。調和の取れた、力強い味わいです。</p>
+        </div>
+        <div class="alacarte-item">
           <div class="alacarte-item-top"><span class="alacarte-name">オート・コート・ド・ニュイ ルージュ 2023</span><span class="alacarte-price">¥11,000</span></div>
           <p class="alacarte-item-desc"><span class="wine-body">ミディアムボディ</span>フランス産のワインです。名門グロ家が手掛けるピノ・ノワールで、上品で長い余韻が魅力です。</p>
         </div>
-        <div class="alacarte-item">
-          <div class="alacarte-item-top"><span class="alacarte-name">バローロ 2021（フラテッリ・ジャコーザ）</span><span class="alacarte-price">¥12,000</span></div>
-          <p class="alacarte-item-desc"><span class="wine-body">フルボディ</span>イタリア産のワインです。力強さと繊細さを併せ持ち、しっかりとしたタンニンが感じられる一本です。</p>
-        </div>
       </div>
     </div>
+
     <div class="wine-note reveal">
       グラスワインからボトルまで、お気軽にご相談ください。<br>
       ※ 価格は税込。ボディは公開情報に基づく味わいの目安です。
@@ -472,42 +533,95 @@ footer { background: #1A1A1A; padding: 64px 80px 36px; }
     <h2 class="sec-heading reveal">その他のドリンク</h2>
 
     <div class="wine-category-block reveal">
+      <div class="alacarte-header"><h3 class="alacarte-category">食前酒</h3><span class="alacarte-en">Aperitif</span></div>
+      <div class="alacarte-items">
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">メロンチェッロソーダ割り</span><span class="alacarte-price">¥900</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">ビール</h3><span class="alacarte-en">Beer</span></div>
       <div class="alacarte-items">
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">キリン ハートランド〈中瓶〉</span><span class="alacarte-price">¥850</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">アサヒ生ビール〈マルエフ〉〈中瓶〉</span><span class="alacarte-price">¥850</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">サッポロラガービール〈赤星〉〈中瓶〉</span><span class="alacarte-price">¥850</span></div></div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">キリン ハートランド〈中瓶〉</span><span class="alacarte-price">¥850</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">アサヒ生ビール〈マルエフ〉〈中瓶〉</span><span class="alacarte-price">¥850</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">サッポロラガービール〈赤星〉〈中瓶〉</span><span class="alacarte-price">¥850</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wine-category-block reveal">
+      <div class="alacarte-header"><h3 class="alacarte-category">サワー</h3><span class="alacarte-en">Sour</span></div>
+      <div class="alacarte-items">
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">レモンサワー</span><span class="alacarte-price">¥800</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">柚子サワー</span><span class="alacarte-price">¥800</span></div>
+        </div>
       </div>
     </div>
 
     <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">紹興酒</h3><span class="alacarte-en">Shaoxing Wine</span></div>
       <div class="alacarte-items">
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">紹興酒ジャパン 春風 からくち　グラス 100ml</span><span class="alacarte-price">¥850</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">紹興酒ジャパン 春風 からくち　500ml</span><span class="alacarte-price">¥3,700</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">古越龍山 純龍　500ml</span><span class="alacarte-price">¥6,500</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">越王台 陳年20年紹興酒　500ml</span><span class="alacarte-price">¥9,000</span></div></div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">紹興酒ジャパン 春風 からくち　グラス 100ml</span><span class="alacarte-price">¥850</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">紹興酒ジャパン 春風 からくち　500ml</span><span class="alacarte-price">¥3,700</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">古越龍山 純龍　500ml</span><span class="alacarte-price">¥6,500</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">越王台 陳年20年紹興酒　500ml</span><span class="alacarte-price">¥9,000</span></div>
+        </div>
       </div>
     </div>
 
     <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">ウイスキー</h3><span class="alacarte-en">Whisky / 30ml</span></div>
       <div class="alacarte-items">
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">イチローズモルト＆グレーン ホワイトラベル</span><span class="alacarte-price">¥900</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">カバラン ディスティラリーセレクト No.2</span><span class="alacarte-price">¥1,000</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">余市</span><span class="alacarte-price">¥1,200</span></div><p class="alacarte-item-desc">ストレート・ロック・ハイボールからお選びいただけます。</p></div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">イチローズモルト＆グレーン ホワイトラベル</span><span class="alacarte-price">¥900</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">カバラン ディスティラリーセレクト No.2</span><span class="alacarte-price">¥1,000</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">余市</span><span class="alacarte-price">¥1,200</span></div>
+          <p class="alacarte-item-desc">ストレート・ロック・ハイボールからお選びいただけます。</p>
+        </div>
       </div>
     </div>
 
     <div class="wine-category-block reveal">
       <div class="alacarte-header"><h3 class="alacarte-category">ノンアルコール・ソフトドリンク</h3><span class="alacarte-en">Non-Alcohol / Soft Drink</span></div>
       <div class="alacarte-items">
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">アサヒゼロ　334ml</span><span class="alacarte-price">¥600</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">ウィルキンソン ジンジャエール〈辛口〉190ml</span><span class="alacarte-price">¥600</span></div></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">アラン・ミリア ソーヴィニヨン・ブラン　100ml</span><span class="alacarte-price">¥700</span></div><p class="alacarte-item-desc">白ぶどうの品種を楽しむグレープジュース</p></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">アラン・ミリア シャルドネ　100ml</span><span class="alacarte-price">¥700</span></div><p class="alacarte-item-desc">白ぶどうの品種を楽しむグレープジュース</p></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">愛媛県産 はるか 100%ジュース　100ml</span><span class="alacarte-price">¥700</span></div><p class="alacarte-item-desc">数量限定</p></div>
-        <div class="alacarte-item"><div class="alacarte-item-top"><span class="alacarte-name">烏龍茶</span><span class="alacarte-price">¥500</span></div></div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">アサヒゼロ　334ml</span><span class="alacarte-price">¥600</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">ウィルキンソン ジンジャエール〈辛口〉190ml</span><span class="alacarte-price">¥600</span></div>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">アラン・ミリア ソーヴィニヨン・ブラン　100ml</span><span class="alacarte-price">¥700</span></div>
+          <p class="alacarte-item-desc">白ぶどうの品種を楽しむグレープジュース</p>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">アラン・ミリア シャルドネ　100ml</span><span class="alacarte-price">¥700</span></div>
+          <p class="alacarte-item-desc">白ぶどうの品種を楽しむグレープジュース</p>
+        </div>
+        <div class="alacarte-item">
+          <div class="alacarte-item-top"><span class="alacarte-name">烏龍茶</span><span class="alacarte-price">¥500</span></div>
+        </div>
       </div>
     </div>
   </section>
